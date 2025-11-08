@@ -1,0 +1,74 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Folders / Left Column */
+.bg-light h5 {
+  margin-bottom: 1rem;
+}
+
+.list-group-item {
+  cursor: pointer;
+}
+
+.list-group-item.active {
+  background-color: #814a92;
+  color: white;
+  border-color: #39764a;
+}
+
+/* 
+  Mailbox / Middle Column */
+.list-group-item {
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+}
+
+.list-group-item:hover {
+  background-color: #e9ecef;
+}
+
+.list-group-item.active {
+  background-color:#007BFF ;
+  color: white;
+}
+.border-start {
+  border-left: 1px solid #dee2e6 !important;
+}
+
+textarea {
+  resize: none;
+}
+
+/* 
+  Toolbar */
+.d-flex input.form-control {
+  min-width: 0;
+}
+
+button .material-symbols-outlined {
+  vertical-align: middle;
+}
+
+/*  Scrollbars for mailbox / preview */
+.flex-grow-1.overflow-auto {
+  overflow-y: auto;
+}
+
+
+@media (max-width: 767px) {
+  .border-start {
+    border-left: none;
+    border-top: 1px solid #dee2e6;
+  }
+}
+
+@media (max-width: 575px) {
+  .d-flex.gap-2 {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
